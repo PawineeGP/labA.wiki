@@ -1,6 +1,6 @@
-#Welcome to the Game by A
+# Welcome to the Game by A
 
-Group members
+## Group members
 
 5711403311	นายพิพัฒน์ พิลาภ
 
